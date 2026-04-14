@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Output</title>
+        <link rel="stylesheet" href="{{url_for('static',filename='bootstrap.min.css')}}">
+    </head>
+    <body>
+<table class="table table-bordered">
+    <tr>
+        <th>name</th>
+        <td>{{name}}</td>
+
+    </tr>
+    <tr>
+        <th>age</th>
+        <td>{{age}}</td>
+
+    </tr>
+    <tr>
+        <th>email</th>
+        <td>{{email}}</td>
+    </tr>
+</table>
+<form action="/home">
+<input type="submit" value="Back to home page">
+</form>
+
+    </body>
+</html>
